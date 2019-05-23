@@ -1,1 +1,1 @@
-[[https://github.com/amarcireau/origami/blob/master/requests.png|alt=requests]]
+[[https://github.com/amarcireau/origami/blob/master/images/requests.png|alt=requests]]
